@@ -1,0 +1,36 @@
+.sobre {
+  display: grid;
+  gap: 1.6rem;
+  padding: 1.5rem;
+}
+
+.sobre__stats {
+  display: grid;
+  gap: 1rem;
+}
+
+.sobre__stats div {
+  padding: 1.1rem;
+  border-radius: 22px;
+  background: rgba(255, 215, 0, 0.08);
+}
+
+.sobre__stats strong {
+  display: block;
+  color: var(--color-yellow);
+  font-family: 'Montserrat', sans-serif;
+}
+
+.sobre__stats span {
+  display: block;
+  margin-top: 0.4rem;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+@media (min-width: 860px) {
+  .sobre {
+    grid-template-columns: minmax(0, 1.1fr) minmax(280px, 0.9fr);
+    align-items: center;
+    padding: 2rem;
+  }
+}

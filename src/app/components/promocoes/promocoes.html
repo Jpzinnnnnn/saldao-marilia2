@@ -1,0 +1,26 @@
+<section id="promocoes" class="section reveal">
+  <div class="container">
+    <div class="section-heading">
+      <span class="eyebrow">
+        <i class="fa-solid fa-percent"></i>
+        Promoções especiais
+      </span>
+      <h2 class="section-title">Ofertas pensadas para fazer você aproveitar mais</h2>
+      <p class="section-description">
+        Banners com destaque para as campanhas que movimentam a loja durante toda a semana.
+      </p>
+    </div>
+
+    <div class="promocoes__grid">
+      @for (promocao of promocoes; track promocao.titulo) {
+        <article class="promocoes__card card-surface">
+          <div class="promocoes__icon">
+            <i [class]="'fa-solid ' + promocao.icone"></i>
+          </div>
+          <h3>{{ promocao.titulo }}</h3>
+          <p>{{ promocao.descricao }}</p>
+        </article>
+      }
+    </div>
+  </div>
+</section>

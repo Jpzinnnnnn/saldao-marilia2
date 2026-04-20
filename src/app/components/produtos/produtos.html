@@ -1,0 +1,31 @@
+<section id="produtos" class="section reveal">
+  <div class="container">
+    <div class="section-heading">
+      <span class="eyebrow">
+        <i class="fa-solid fa-shirt"></i>
+        Produtos em destaque
+      </span>
+      <h2 class="section-title">Peças selecionadas para renovar seu estilo</h2>
+      <p class="section-description">
+        Escolha seus favoritos e aproveite preços especiais em uma seleção preparada para
+        toda a família.
+      </p>
+    </div>
+
+    <div class="produtos__grid">
+      @for (produto of produtos; track produto.nome) {
+        <article class="produtos__card card-surface">
+          <img [src]="produto.imagem" [alt]="produto.nome">
+
+          <div class="produtos__body">
+            <h3>{{ produto.nome }}</h3>
+            <p>{{ produto.preco }}</p>
+            <a class="button-primary produtos__button" href="https://wa.me/5514991677085" target="_blank" rel="noopener">
+              Comprar
+            </a>
+          </div>
+        </article>
+      }
+    </div>
+  </div>
+</section>

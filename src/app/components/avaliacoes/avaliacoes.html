@@ -1,0 +1,30 @@
+<section class="section reveal">
+  <div class="container">
+    <div class="section-heading">
+      <span class="eyebrow">
+        <i class="fa-solid fa-star"></i>
+        Avaliações
+      </span>
+      <h2 class="section-title">Quem compra na Saldão Marília volta a recomendar</h2>
+      <p class="section-description">
+        Depoimentos fictícios para representar a experiência de quem encontra variedade,
+        economia e praticidade na loja.
+      </p>
+    </div>
+
+    <div class="avaliacoes__grid">
+      @for (avaliacao of avaliacoes; track avaliacao.nome) {
+        <article class="avaliacoes__card card-surface">
+          <div class="avaliacoes__stars" aria-label="5 estrelas">
+            @for (star of [1, 2, 3, 4, 5]; track star) {
+              <i class="fa-solid fa-star"></i>
+            }
+          </div>
+
+          <p>{{ avaliacao.texto }}</p>
+          <strong>{{ avaliacao.nome }}</strong>
+        </article>
+      }
+    </div>
+  </div>
+</section>

@@ -1,0 +1,48 @@
+.produtos__grid {
+  display: grid;
+  gap: 1.2rem;
+}
+
+.produtos__card {
+  overflow: hidden;
+}
+
+.produtos__card img {
+  width: 100%;
+  aspect-ratio: 4 / 4.8;
+  object-fit: cover;
+}
+
+.produtos__body {
+  padding: 1.2rem;
+}
+
+.produtos__body h3 {
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.produtos__body p {
+  margin-top: 0.4rem;
+  color: var(--color-yellow);
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.35rem;
+  font-weight: 800;
+}
+
+.produtos__button {
+  width: 100%;
+  margin-top: 1rem;
+}
+
+@media (min-width: 640px) {
+  .produtos__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 992px) {
+  .produtos__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

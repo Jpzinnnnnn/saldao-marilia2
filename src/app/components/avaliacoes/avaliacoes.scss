@@ -1,0 +1,31 @@
+.avaliacoes__grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.avaliacoes__card {
+  padding: 1.4rem;
+}
+
+.avaliacoes__stars {
+  display: flex;
+  gap: 0.35rem;
+  color: var(--color-yellow);
+}
+
+.avaliacoes__card p {
+  margin-top: 1rem;
+  color: rgba(255, 255, 255, 0.74);
+}
+
+.avaliacoes__card strong {
+  display: block;
+  margin-top: 1rem;
+  font-family: 'Montserrat', sans-serif;
+}
+
+@media (min-width: 768px) {
+  .avaliacoes__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
