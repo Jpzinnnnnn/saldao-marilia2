@@ -1,48 +1,84 @@
 .produtos__grid {
   display: grid;
-  gap: 1.2rem;
+  gap: 1rem;
+  grid-template-columns: 1fr;
 }
 
 .produtos__card {
   overflow: hidden;
+  border-radius: 16px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.produtos__card:hover {
+  transform: translateY(-5px);
 }
 
 .produtos__card img {
   width: 100%;
-  aspect-ratio: 4 / 4.8;
+  height: 240px;
   object-fit: cover;
+  display: block;
 }
 
 .produtos__body {
-  padding: 1.2rem;
+  padding: 1rem;
 }
 
 .produtos__body h3 {
-  font-size: 1.15rem;
+  font-size: 1rem;
   font-weight: 600;
+  line-height: 1.4;
 }
 
 .produtos__body p {
-  margin-top: 0.4rem;
+  margin-top: 0.5rem;
   color: var(--color-yellow);
-  font-family: 'Montserrat', sans-serif;
-  font-size: 1.35rem;
+  font-size: 1.3rem;
   font-weight: 800;
 }
 
 .produtos__button {
   width: 100%;
   margin-top: 1rem;
+  padding: 12px;
+  font-size: 1rem;
 }
 
+/* Tablet */
 @media (min-width: 640px) {
   .produtos__grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 
+/* Desktop */
 @media (min-width: 992px) {
   .produtos__grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Celulares pequenos */
+@media (max-width: 480px) {
+  .produtos__card img {
+    height: 200px;
+  }
+
+  .produtos__body {
+    padding: 0.9rem;
+  }
+
+  .produtos__body h3 {
+    font-size: 0.95rem;
+  }
+
+  .produtos__body p {
+    font-size: 1.15rem;
+  }
+
+  .produtos__button {
+    padding: 10px;
+    font-size: 0.95rem;
   }
 }
